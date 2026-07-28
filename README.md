@@ -64,6 +64,3 @@ This project is an interactive Power BI dashboard built to analyze sales and pro
 - B.Tech CSE (Data Science)
 - Power BI | SQL | Python | Excel | Pandas | NumPy
 
----
-
-## ⭐ If you found this project useful, please give it a Star!
